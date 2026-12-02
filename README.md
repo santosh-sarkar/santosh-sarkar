@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Santosh Sarkar, and I'm a BSc.CSIT student from Nepal, aspiring to become a software engineer. I love building web applications and learning new technologies.</h2>
+<h2 data-importer="text" align="left">Hi 👋! I am Santosh Sarkar, BSc.CSIT student from Nepal, aspiring to become a software engineer. I love building web applications and learning new technologies.</h2>
 
 ###
 
